@@ -129,6 +129,16 @@ body {
 .app-footer a:hover {
   color: var(--gold);
 }
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  align-items: center;
+}
+.footer-links a.footer-pay {
+  color: var(--gold);
+  font-weight: 500;
+}
 
 /* ---------------------------------------------------------------- buttons */
 .btn-primary,
@@ -874,6 +884,45 @@ body {
   gap: 12px;
   flex-wrap: wrap;
   margin-top: 28px;
+}
+.ending-eco {
+  margin-top: 22px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+.ending-eco-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--dim);
+  margin-bottom: 10px;
+}
+.ending-eco-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+}
+.ending-eco-links a {
+  font-size: 13px;
+  color: var(--muted);
+  text-decoration: none;
+  padding: 5px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+.ending-eco-links a:hover {
+  color: var(--gold-soft);
+  border-color: var(--gold-soft);
+}
+.ending-eco-links a.ending-eco-cta {
+  color: var(--gold);
+  border-color: rgba(246, 196, 83, 0.45);
+}
+.ending-eco-links a.ending-eco-cta:hover {
+  border-color: var(--gold);
 }
 
 /* ---------------------------------------------------------------- responsive */

@@ -127,6 +127,41 @@ export default function EndingScreen({ state, lang, onRetrySeed, onTryAnother }:
             {tr(UI.exportImage, lang)}
           </button>
         </div>
+
+        <div className="ending-eco">
+          <span className="ending-eco-label">{tr(UI.ecoNextStep, lang)}</span>
+          <div className="ending-eco-links">
+            <a
+              href="https://architect.psyverse.fun/?src=psyverse-genesis"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {tr(UI.openArchitect, lang)} ↗
+            </a>
+            <a
+              href="https://bluefruit.psyverse.fun/?src=psyverse-genesis"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {tr(UI.openBlueFruit, lang)} ↗
+            </a>
+            <a
+              href="https://ai-for-money.psyverse.fun/?src=psyverse-genesis"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {tr(UI.openAiForMoney, lang)} ↗
+            </a>
+            <a
+              href="https://psyverse.fun/pay?src=psyverse-genesis"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="ending-eco-cta"
+            >
+              {tr(UI.openPay, lang)} ↗
+            </a>
+          </div>
+        </div>
       </div>
     </div>
   );

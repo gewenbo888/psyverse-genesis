@@ -58,6 +58,12 @@ export const UI = {
   built: { en: 'Built', zh: '已建成' },
   menu: { en: 'Menu', zh: '菜单' },
   language: { en: '语言', zh: 'Language' },
+  ecoNextStep: { en: 'Continue in the Psyverse ecosystem', zh: '在 Psyverse 生态中继续探索' },
+  openArchitect: { en: 'Model civilizations in Architect', zh: '前往文明架构师深度推演' },
+  openBlueFruit: { en: 'BlueFruit AI Drama', zh: '蓝果短剧' },
+  openAiForMoney: { en: 'AI for Money', zh: 'AI for Money' },
+  openPay: { en: 'Reality Sovereignty OS', zh: '《现实主权》自贩机' },
+  openPayment: { en: 'Payment Hub', zh: '官方收款' },
 } as const;
 
 export type UIKey = keyof typeof UI;

@@ -150,9 +150,57 @@ export default function App() {
       </main>
       <footer className="app-footer">
         <span>{tr(UI.disclaimer, lang)}</span>
-        <a href="https://psyverse.fun/" target="_blank" rel="noreferrer">
-          {tr(UI.backToPsyverse, lang)} ↗
-        </a>
+        <nav className="footer-links" aria-label="Psyverse Ecosystem">
+          <a href="https://psyverse.fun/" target="_blank" rel="noopener noreferrer">
+            {tr(UI.backToPsyverse, lang)} ↗
+          </a>
+          <a href="https://architect.psyverse.fun/" target="_blank" rel="noopener noreferrer">
+            {lang === 'zh' ? '文明架构师' : 'Architect'}
+          </a>
+          <a href="https://psyverse-os.psyverse.fun/" target="_blank" rel="noopener noreferrer">
+            PsyVerse OS
+          </a>
+          <a href="https://bluefruit.psyverse.fun/" target="_blank" rel="noopener noreferrer">
+            {tr(UI.openBlueFruit, lang)}
+          </a>
+          <a href="https://ai-for-money.psyverse.fun/" target="_blank" rel="noopener noreferrer">
+            {tr(UI.openAiForMoney, lang)}
+          </a>
+          <a href="https://aha.psyverse.fun/" target="_blank" rel="noopener noreferrer">
+            Aha
+          </a>
+          <a href="https://chainmind.psyverse.fun/" target="_blank" rel="noopener noreferrer">
+            {lang === 'zh' ? '链脑' : 'ChainMind'}
+          </a>
+          <a href="https://convergence.psyverse.fun/" target="_blank" rel="noopener noreferrer">
+            {lang === 'zh' ? '趋同图谱' : 'Convergence'}
+          </a>
+          <a href="https://ideaspace.psyverse.fun/" target="_blank" rel="noopener noreferrer">
+            {lang === 'zh' ? '概念空间' : 'IdeaSpace'}
+          </a>
+          <a href="https://ledger.psyverse.fun/" target="_blank" rel="noopener noreferrer">
+            {lang === 'zh' ? '生命账簿' : 'Life Ledger'}
+          </a>
+          <a href="https://psyverse.fun/atlas" target="_blank" rel="noopener noreferrer">
+            {lang === 'zh' ? '生态图谱' : 'Atlas'}
+          </a>
+          <a
+            href="https://psyverse.fun/pay?src=psyverse-genesis"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="footer-pay"
+          >
+            {tr(UI.openPay, lang)}
+          </a>
+          <a
+            href="https://psyverse.fun/payment?src=psyverse-genesis"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="footer-pay"
+          >
+            {tr(UI.openPayment, lang)}
+          </a>
+        </nav>
       </footer>
     </div>
   );

@@ -163,8 +163,11 @@ export default function App() {
           <a href="https://bluefruit.psyverse.fun/" target="_blank" rel="noopener noreferrer">
             {tr(UI.openBlueFruit, lang)}
           </a>
-          <a href="https://ai-for-money.psyverse.fun/" target="_blank" rel="noopener noreferrer">
+          <a href="https://ai-for-money.psyverse.fun/?src=psyverse-genesis" target="_blank" rel="noopener noreferrer">
             {tr(UI.openAiForMoney, lang)}
+          </a>
+          <a href="https://sovereign-ai.psyverse.fun/?src=psyverse-genesis" target="_blank" rel="noopener noreferrer" className="footer-pay">
+            {lang === 'zh' ? '77 件套源码 ($59)' : '77-Kit Bundle ($59)'}
           </a>
           <a href="https://aha.psyverse.fun/" target="_blank" rel="noopener noreferrer">
             Aha

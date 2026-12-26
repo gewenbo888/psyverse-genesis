@@ -166,8 +166,11 @@ export default function App() {
           <a href="https://ai-for-money.psyverse.fun/?src=psyverse-genesis" target="_blank" rel="noopener noreferrer">
             {tr(UI.openAiForMoney, lang)}
           </a>
-          <a href="https://sovereign-ai.psyverse.fun/?src=psyverse-genesis" target="_blank" rel="noopener noreferrer" className="footer-pay">
-            {lang === 'zh' ? '77 件套源码 ($59)' : '77-Kit Bundle ($59)'}
+          <a href="https://psyverse.fun/pay?src=psyverse-genesis&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="footer-pay">
+            {lang === 'zh' ? '81 件套源码 ($59)' : '81-Kit Bundle ($59)'}
+          </a>
+          <a href="https://sovereign-ai.psyverse.fun/?src=psyverse-genesis" target="_blank" rel="noopener noreferrer">
+            {lang === 'zh' ? '83 款在线 API' : '83 Live APIs'}
           </a>
           <a href="https://aha.psyverse.fun/" target="_blank" rel="noopener noreferrer">
             Aha
@@ -188,7 +191,7 @@ export default function App() {
             {lang === 'zh' ? '生态图谱' : 'Atlas'}
           </a>
           <a
-            href="https://psyverse.fun/pay?src=psyverse-genesis"
+            href="https://psyverse.fun/pay?src=psyverse-genesis&sku=master"
             target="_blank"
             rel="noopener noreferrer"
             className="footer-pay"

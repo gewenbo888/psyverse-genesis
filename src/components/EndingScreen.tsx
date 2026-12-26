@@ -153,12 +153,20 @@ export default function EndingScreen({ state, lang, onRetrySeed, onTryAnother }:
               {tr(UI.openAiForMoney, lang)} ↗
             </a>
             <a
-              href="https://psyverse.fun/pay?src=psyverse-genesis"
+              href="https://psyverse.fun/pay?src=psyverse-genesis&sku=master"
               target="_blank"
               rel="noopener noreferrer"
               className="ending-eco-cta"
             >
               {tr(UI.openPay, lang)} ↗
+            </a>
+            <a
+              href="https://psyverse.fun/pay?src=psyverse-genesis&sku=sovereign-ai#arsenal"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="ending-eco-cta"
+            >
+              {lang === 'zh' ? '81 件套源码 ($59)' : '81-Kit Bundle ($59)'} ↗
             </a>
           </div>
         </div>
